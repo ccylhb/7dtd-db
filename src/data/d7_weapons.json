@@ -2912,7 +2912,7 @@
    "TacticalAssaultRifle.png",
    "Tactical Assault Rifle.png"
   ],
-  "intro": "The Tactical Assault Rifle is a short- to medium-ranged automatic weapon, affected by the Machine Gunner perk. Similar to other machine guns and rifles, the Tactical Assault Rifle uses 7.62mm Rounds as Ammunition. It is heavily based on the real-life [https://en.m.wikipedia.org/wiki/M4_carbine M4 Carbine], although the M4 fires smaller 5.56×45mm NATO rounds. The rifle is likely a short stroke piston system with the absence of a rear buffer tube with instead in place what appears to be a hand saw.",
+  "intro": "The Tactical Assault Rifle is a short- to medium-ranged automatic weapon, affected by the Machine Gunner perk. Similar to other machine guns and rifles, the Tactical Assault Rifle uses 7.62mm Rounds as Ammunition. It is heavily based on the real-life [https://en.m.wikipedia.org/wiki/M4_carbine M4 Carbine], although the M4 fires smaller 5.56×45mm NATO rounds. Despite the fact that the real firearm itself operates on a direct impingement mechanism, the rifle is likely a short stroke piston system with the absence of a rear buffer tube with instead in place what appears to be a hand saw.",
   "description": "",
   "group": "Ammo/Weapons",
   "item_type": "Machine Gun",
